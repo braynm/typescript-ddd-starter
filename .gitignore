@@ -1,0 +1,19 @@
+# Dependencies: pnpm install rebuilds them from pnpm-lock.yaml
+node_modules/
+
+# Build output from esbuild
+dist/
+
+# Test coverage reports
+coverage/
+
+# Environment files hold secrets. Keep only the example.
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# macOS
+.DS_Store

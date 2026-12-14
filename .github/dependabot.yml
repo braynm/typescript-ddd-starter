@@ -1,0 +1,18 @@
+version: 2
+updates:
+  # pnpm projects use the npm ecosystem
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      # One pull request for all minor and patch updates. A major update gets its own.
+      minor-and-patch:
+        update-types: [minor, patch]
+
+  # Keeps the pinned commit of each action in .github/workflows current
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

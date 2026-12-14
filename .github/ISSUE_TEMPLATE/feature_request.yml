@@ -1,0 +1,26 @@
+name: Feature request
+description: Something the starter should do or show
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The starter stays small on purpose. A feature fits when most projects built from it would need it, or when it shows a pattern the examples don't.
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What are you trying to do, and what gets in the way today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What you propose
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you considered
+      description: Including doing it in your own project instead of in the starter.
