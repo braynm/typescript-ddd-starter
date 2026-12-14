@@ -19,7 +19,7 @@ The files in `.github/` only work fully when these repository settings are on. A
 
 - [ ] `CODE_OF_CONDUCT.md` still says `[INSERT CONTACT METHOD]`. Replace it with a real way to reach you, such as an address set up for the project.
 - [ ] Check the name and year in `LICENSE`.
-- [ ] Add `repository`, `homepage`, and `bugs` to `package.json` once the repository has a URL.
+- [x] `repository`, `homepage`, and `bugs` in `package.json` point at the repository.
 - [ ] Make sure you have the right to publish all of it. Code written for an employer may belong to the employer.
 
 ## What the workflows do

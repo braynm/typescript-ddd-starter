@@ -4,6 +4,14 @@
   "private": true,
   "description": "A TypeScript API starter with domain-driven layers, errors as values, and tests against a real Postgres",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/braynm/typescript-ddd-starter.git"
+  },
+  "homepage": "https://github.com/braynm/typescript-ddd-starter#readme",
+  "bugs": {
+    "url": "https://github.com/braynm/typescript-ddd-starter/issues"
+  },
   "type": "module",
   "engines": {
     "node": ">=22.9"

@@ -22,6 +22,13 @@ You need three things installed:
 - [pnpm](https://pnpm.io). Run `corepack enable` once and Node provides it.
 - [Docker](https://www.docker.com/products/docker-desktop/), running. Check with `docker info`.
 
+Get the code. `my-api` is the folder it lands in, so pick your own name:
+
+```sh
+git clone https://github.com/braynm/typescript-ddd-starter.git my-api
+cd my-api
+```
+
 Then, in the project folder:
 
 ```sh
