@@ -11,7 +11,7 @@ The files in `.github/` only work fully when these repository settings are on. A
 | Private vulnerability reporting | Code security | `SECURITY.md` tells people to report through it |
 | Secret scanning, with push protection | Code security | Blocks a push that contains a key or a token |
 | Dependabot alerts | Code security | Tells you when a dependency gets a known vulnerability |
-| Dependency graph | Code security | The dependency review workflow reads it. On by default for public repositories. |
+| Dependency graph | Code security | The dependency review workflow reads it, and fails with `Forbidden` while it is off. Do not count on it being on. Turning on Dependabot alerts turns it on too. |
 | Branch protection for `main` | Branches | Require a pull request, and require the `check` job of the CI workflow to pass |
 | Code scanning default setup | Code security | Leave it **off**. `.github/workflows/codeql.yml` already runs CodeQL, and the two conflict. |
 
