@@ -17,7 +17,7 @@ The files in `.github/` only work fully when these repository settings are on. A
 
 ## Before the first publish
 
-- [ ] `CODE_OF_CONDUCT.md` still says `[INSERT CONTACT METHOD]`. Replace it with a real way to reach you, such as an address set up for the project.
+- [x] `CODE_OF_CONDUCT.md` names a contact for reports. It ships with the placeholder `[INSERT CONTACT METHOD]`, so check that none is left.
 - [ ] Check the name and year in `LICENSE`.
 - [x] `repository`, `homepage`, and `bugs` in `package.json` point at the repository.
 - [ ] Make sure you have the right to publish all of it. Code written for an employer may belong to the employer.
